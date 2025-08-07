@@ -1,0 +1,78 @@
+﻿@model IEnumerable<U1_evaluacion_sumativa.Models.InicioProyecto>
+
+@{
+    ViewData["Title"] = "Index";
+
+    
+
+    string estadoFiltro = ViewData["EstadoFiltro"] as string ?? "Todos";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New</a>
+</p>
+
+
+<ul class="nav nav-tabs mb-3">
+    <li class="nav-item">
+        <a class="nav-link @(estadoFiltro == "Todos" ? "active" : "")" asp-action="Index">Todos</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link @(estadoFiltro == "EnProceso" ? "active" : "")" asp-action="IndexEnProceso">En Proceso</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link @(estadoFiltro == "Cancelados" ? "active" : "")" asp-action="IndexCancelados">Cancelados</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link @(estadoFiltro == "Finalizados" ? "active" : "")" asp-action="IndexFinalizados">Finalizados</a>
+    </li>
+</ul>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.EntidadInvolucrada)</th>
+            <th>@Html.DisplayNameFor(model => model.FechaInicio)</th>
+            <th>@Html.DisplayNameFor(model => model.FechaFinalizacion)</th>
+            <th>@Html.DisplayNameFor(model => model.Estado)</th>
+            <th>@Html.DisplayNameFor(model => model.Observaciones)</th>
+            <th>@Html.DisplayNameFor(model => model.Proyecto)</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.EntidadInvolucrada)</td>
+                <td>@Html.DisplayFor(modelItem => item.FechaInicio)</td>
+                <td>@Html.DisplayFor(modelItem => item.FechaFinalizacion)</td>
+                <td>
+                    @{
+                        string textoEstado = item.Estado switch
+                        {
+
+                            0 => "Cancelado",
+
+                            1 => "En Proceso",
+
+                            2 => "Finalizado",
+
+                            _ => "Desconocido"
+                        };
+                    }
+                    @textoEstado
+                </td>
+                <td>@Html.DisplayFor(modelItem => item.Observaciones)</td>
+                <td>@item.Proyecto?.Nombre</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Editar</a> |
+                    <a asp-action="Details" asp-route-id="@item.Id">Detalle</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

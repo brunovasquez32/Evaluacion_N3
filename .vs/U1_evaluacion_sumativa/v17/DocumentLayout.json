@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\documents\\bruno\\u1_evaluacion_sumativa\\views\\inicioproyectoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\inicioproyectoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\documents\\bruno\\u1_evaluacion_sumativa\\views\\inicioproyectoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\inicioproyectoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\documents\\bruno\\u1_evaluacion_sumativa\\controllers\\inicioproyectoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:controllers\\inicioproyectoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\documents\\bruno\\u1_evaluacion_sumativa\\views\\direccionamientoips\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\direccionamientoips\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\documents\\bruno\\u1_evaluacion_sumativa\\views\\direccionamientoips\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\direccionamientoips\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\documents\\bruno\\u1_evaluacion_sumativa\\views\\direccionamientoips\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\direccionamientoips\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\documents\\bruno\\u1_evaluacion_sumativa\\views\\direccionamientoips\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\direccionamientoips\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\InicioProyectoes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\InicioProyectoes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\InicioProyectoes\\Index.cshtml",
+              "RelativeToolTip": "Views\\InicioProyectoes\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T16:26:10.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InicioProyectoesController.cs",
+              "DocumentMoniker": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Controllers\\InicioProyectoesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InicioProyectoesController.cs",
+              "ToolTip": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Controllers\\InicioProyectoesController.cs",
+              "RelativeToolTip": "Controllers\\InicioProyectoesController.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAA8wPQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T16:19:14.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\InicioProyectoes\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\InicioProyectoes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\InicioProyectoes\\Details.cshtml",
+              "RelativeToolTip": "Views\\InicioProyectoes\\Details.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwD8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T16:15:42.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\DireccionamientoIps\\Index.cshtml",
+              "ToolTip": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Index.cshtml",
+              "RelativeToolTip": "Views\\DireccionamientoIps\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T16:13:49.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\DireccionamientoIps\\Details.cshtml",
+              "ToolTip": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Details.cshtml",
+              "RelativeToolTip": "Views\\DireccionamientoIps\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T16:13:05.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\DireccionamientoIps\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Edit.cshtml",
+              "RelativeToolTip": "Views\\DireccionamientoIps\\Edit.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T16:12:16.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\DireccionamientoIps\\Create.cshtml",
+              "ToolTip": "C:\\Users\\alumno\\Documents\\Bruno\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Create.cshtml",
+              "RelativeToolTip": "Views\\DireccionamientoIps\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T16:10:26.978Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
